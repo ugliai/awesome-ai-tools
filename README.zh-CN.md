@@ -1,6 +1,6 @@
 # Awesome AI Tools｜AI 工具精选
 
-精选 **677 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
+精选 **680 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
 
 与 [丑橘AI · UgliAI Hub](https://ugliai.com/) 同步维护 —— 每个条目都指向完整测评，而不只是官网链接。
 
@@ -13,14 +13,14 @@
 
 - [对话](#对话) (56)
 - [绘图](#绘图) (60)
-- [编程](#编程) (80)
+- [编程](#编程) (82)
 - [写作](#写作) (55)
 - [办公](#办公) (89)
 - [音视频](#音视频) (103)
 - [搜索](#搜索) (44)
 - [智能体](#智能体) (93)
 - [MCP](#mcp) (62)
-- [其他](#其他) (35)
+- [其他](#其他) (36)
 
 ## 对话
 
@@ -169,6 +169,7 @@
 | [MindsDB Query Engine](https://mindshub.ai/mindsdb-query-engine) 🇨🇳⭐ | MindsDB Query Engine 是面向 AI Agent 的自托管语义与联邦查询层，以统一 SQL 访问数据库、SaaS、文件和知识库，并用 Jobs 自动刷新。 | 免费 | 4.4 | [测评](https://ugliai.com/ai-tools/minds/) |
 | [OpenCode](https://opencode.ai/) 🇨🇳⭐ | OpenCode 是面向终端和开发者工作流的开源 AI 编程工具，适合命令行改代码、自动化任务和本地开发流程。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/opencode/) |
 | [Pathway AI Pipelines](https://github.com/pathwaycom/llm-app) 🇨🇳⭐ | Pathway AI Pipelines 是 pathwaycom/llm-app 仓库的现行产品定位，提供可运行、可修改和可部署的 RAG、实时索引与企业搜索模板。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/pathway-ai-pipelines/) |
+| [Qwen Code](https://qwenlm.github.io/qwen-code-docs/) 🇨🇳⭐ | Qwen Code 是阿里通义团队开源的终端 AI 编码 agent（Apache-2.0，GitHub 2.6 万+ star），支持 OpenAI/Anthropic/Gemini/Qwen 多协议与本地模型。 | 免费 | 4.4 | [测评](https://ugliai.com/ai-tools/qwen-code/) |
 | [Replit Agent](https://replit.com) ⭐ | Replit Agent 深度评测：从自然语言建应用、浏览器调试、数据库与发布，到按实际工作量计费、连接器权限和团队审批边界，分析它适合哪些项目，并与 Cursor、Claude Code、GitHub Copilot、Lovable、v0 等工具比较。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/replit-agent/) |
 | [Serena](https://oraios.github.io/serena/) 🇨🇳⭐ | Serena 是面向编码 Agent 的 MIT 开源语义代码工具包，通过 MCP、LSP 或付费 JetBrains 后端提供符号检索、引用分析、编辑、重构和调试。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/serena/) |
 | [Superpowers](https://github.com/obra/superpowers) 🇨🇳⭐ | Superpowers 深度测评：为 Claude Code 等编程 Agent 打造的开源技能（Skills）库与工作流框架，内置头脑风暴、计划、TDD、子代理开发等经过验证的流程。 | 免费 | 4.4 | [测评](https://ugliai.com/ai-tools/superpowers/) |
@@ -200,6 +201,7 @@
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazon Q Developer 是 AWS 面向软件开发全生命周期的 AI 助手，覆盖 IDE、CLI、AWS 控制台、代码安全扫描与 Java/.NET 现代化。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/amazon-q/) |
 | [claude-mem](https://cmem.ai/) 🇨🇳 | claude-mem 13.11 是 Apache-2.0 的 Claude Code 持久记忆插件。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/claude-mem/) |
 | [ECC](https://github.com/affaan-m/ECC) 🇨🇳 | ECC（Everything Claude Code）是跨 Claude Code、Codex、Cursor、OpenCode 等编程智能体环境的工作流套件，本文重点评估 v2 开源版与托管 ECC Pro、安装侵入性、Hooks、Skills、权限及版本锁定风险。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/ecc/) |
+| [JeecgBoot](https://jeecg.com) 🇨🇳 | JeecgBoot 是国产企业级 AI 低代码平台（Apache-2.0，GitHub 4.7 万+ star），在线表单、代码生成、报表大屏加内置 AI 应用平台与 RAG 知识库。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/jeecgboot/) |
 | [Junie](https://www.jetbrains.com/junie) | Junie 是 JetBrains 的 AI 编程 Agent，可在受支持的 JetBrains IDE 中理解项目、制定计划、编辑多文件并运行测试。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/junie/) |
 | [Lovable](https://lovable.dev) |  | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/lovable/) |
 | [Pieces](https://pieces.app) | Pieces 是运行在个人电脑上的 AI 工作记忆层，由 PiecesOS 持续捕获屏幕、剪贴板和可选音频，将开发活动整理为本地时间线、对话搜索与摘要。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/pieces/) |
@@ -743,6 +745,7 @@
 | [Albert AI](https://albert.ai) | Albert AI 是面向企业付费媒体团队的自主跨渠道营销平台，可规划、搭建并优化搜索、社交、视频和程序化广告。 | 付费 | 4 | [测评](https://ugliai.com/ai-tools/albert-ai/) |
 | [Daily Stock Analysis](https://dsa.zhulinsen.tech) 🇨🇳 | Daily Stock Analysis 是 ZhuLinsen 维护的多市场股票研究系统，整合行情、新闻、技术面、基本面、Agent 问股、回测和多渠道推送。 | 免费 | 4 | [测评](https://ugliai.com/ai-tools/daily-stock-analysis/) |
 | [Duolingo Max](https://www.duolingo.com/duolingo-max) | Duolingo Max 是面向语言学习者的高级订阅，以 Video Call 和 Roleplay 提供低压力口语及情景对话练习；本文核对支持语言、iOS/Android 推送差异、与 Super 的权益边界，并说明 AI 反馈、未成年人监督及不能承诺流利度或考试结果的限制。 | 付费 | 4 | [测评](https://ugliai.com/ai-tools/duolingo-max/) |
+| [OmniRoute](https://omniroute.online) | OmniRoute 是开源自托管的 AI 网关（MIT，GitHub 4.3 万+ star），一个端点聚合 290 家供应商、500+ 模型，支持自动故障转移与 token 压缩。 | 免费 | 4 | [测评](https://ugliai.com/ai-tools/omniroute/) |
 | [Sensely](https://sensely.com) 🇨🇳 | Sensely 是面向保险机构、医疗服务商、药企与雇主的企业级虚拟护士和健康导航平台，以可定制角色、文字与语音对话连接症状分流、慢病随访、服务导航和后台流程。 | 付费 | 4 | [测评](https://ugliai.com/ai-tools/sensely/) |
 | [Question.AI](https://www.questionai.com/) 🇨🇳 | Question.AI 是支持拍照、文本和 PDF 输入的 AI 作业助手。 | 免费增值 | 3.8 | [测评](https://ugliai.com/ai-tools/question-ai/) |
 | [Bron](https://askbron.ai/) | Bron 是 PlayVision 的 18+ AI 体育研究工具，免费版每天 3 次提问，Pro 为每月 29.99 美元或每年 249.99 美元；它不接受下注，预测可能不可靠，且 Anthropic 请求经 Helicone、PostHog 可见响应内容。 | 免费增值 | 3.7 | [测评](https://ugliai.com/ai-tools/bron/) |

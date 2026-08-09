@@ -1,6 +1,6 @@
 # Awesome AI Tools
 
-A curated list of **677 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
+A curated list of **680 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
 
 Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links to a full review, not just a homepage link.
 
@@ -13,14 +13,14 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 
 - [Chat & Assistants](#chat--assistants) (56)
 - [Image Generation](#image-generation) (60)
-- [Coding](#coding) (80)
+- [Coding](#coding) (82)
 - [Writing](#writing) (55)
 - [Productivity](#productivity) (89)
 - [Audio & Video](#audio--video) (103)
 - [Search](#search) (44)
 - [AI Agents](#ai-agents) (93)
 - [MCP Servers](#mcp-servers) (62)
-- [Others](#others) (35)
+- [Others](#others) (36)
 
 ## Chat & Assistants
 
@@ -169,6 +169,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [MindsDB Query Engine](https://mindshub.ai/mindsdb-query-engine) 🇨🇳⭐ | MindsDB Query Engine is a self-hosted semantic and federated query layer for AI agents, exposing databases, SaaS applications, files, and knowledge bases through one SQL surface. | Free | 4.4 | [review](https://ugliai.com/en/ai-tools/minds/) |
 | [OpenCode](https://opencode.ai/) 🇨🇳⭐ | OpenCode is an AI coding tool for terminal-centric developer workflows, code editing, automation, and local projects. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/opencode/) |
 | [Pathway AI Pipelines](https://github.com/pathwaycom/llm-app) 🇨🇳⭐ | Pathway AI Pipelines is the current identity of the official pathwaycom/llm-app repository, offering runnable RAG, live indexing, and enterprise-search templates. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/pathway-ai-pipelines/) |
+| [Qwen Code](https://qwenlm.github.io/qwen-code-docs/) 🇨🇳⭐ | Qwen Code is Alibaba's open-source terminal AI coding agent (Apache-2.0, 26.8k+ GitHub stars) supporting OpenAI, Anthropic, Gemini and Qwen protocols plus local models. | Free | 4.4 | [review](https://ugliai.com/en/ai-tools/qwen-code/) |
 | [Replit Agent](https://replit.com) ⭐ | Replit Agent review covering app building, browser testing, effort-based billing, connector permissions, deployment, and alternatives for teams. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/replit-agent/) |
 | [Serena](https://oraios.github.io/serena/) 🇨🇳⭐ | Serena is an MIT-licensed semantic code toolkit for coding agents, using MCP with a free LSP backend or a paid JetBrains backend for symbol retrieval, references, editing, refactoring, and debugging. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/serena/) |
 | [Superpowers](https://github.com/obra/superpowers) 🇨🇳⭐ | Superpowers review: the open-source skills library and workflow framework for Claude Code and coding agents, with battle-tested brainstorming, planning, TDD, and subagent development flows. | Free | 4.4 | [review](https://ugliai.com/en/ai-tools/superpowers/) |
@@ -201,6 +202,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Baidu Comate](https://comate.baidu.com) 🇨🇳 | Baidu Comate is a China-focused AI development product offering the Comate AI IDE and plugins for established IDEs. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/comate/) |
 | [claude-mem](https://cmem.ai/) 🇨🇳 | claude-mem 13.11 is an Apache-2.0 persistent-memory plugin for Claude Code. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/claude-mem/) |
 | [ECC](https://github.com/affaan-m/ECC) 🇨🇳 | ECC is a cross-harness coding-agent workflow suite, reviewed across v2 OSS, hosted Pro, invasive installs, hooks, skills, permissions, and commit pinning. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/ecc/) |
+| [JeecgBoot](https://jeecg.com) 🇨🇳 | JeecgBoot is a Chinese enterprise AI low-code platform (Apache-2.0, 47.3k+ GitHub stars) combining online forms, code generation, reports and dashboards with a built-in AI application platform and RAG knowledge base. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/jeecgboot/) |
 | [Junie](https://www.jetbrains.com/junie) | Junie is JetBrains' coding agent for supported JetBrains IDEs. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/junie/) |
 | [Lovable](https://lovable.dev) |  | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/lovable/) |
 | [Pieces](https://pieces.app) | Pieces is an on-device AI memory layer powered by the PiecesOS background service. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/pieces/) |
@@ -743,6 +745,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Albert AI](https://albert.ai) | Albert AI autonomously operates enterprise paid media across search, social, video, and programmatic channels. | Paid | 4 | [review](https://ugliai.com/en/ai-tools/albert-ai/) |
 | [Daily Stock Analysis](https://dsa.zhulinsen.tech) 🇨🇳 | Daily Stock Analysis is ZhuLinsen's multi-market research system for market data, news, technicals, fundamentals, agent Q&A, backtests, and scheduled reports. | Free | 4 | [review](https://ugliai.com/en/ai-tools/daily-stock-analysis/) |
 | [Duolingo Max](https://www.duolingo.com/duolingo-max) | Duolingo Max adds Video Call and Roleplay to Super; this guide checks language, platform, rollout, feedback, and learning limits. | Paid | 4 | [review](https://ugliai.com/en/ai-tools/duolingo-max/) |
+| [OmniRoute](https://omniroute.online) | OmniRoute is a self-hosted open-source AI gateway (MIT, 43.5k+ GitHub stars) aggregating 290 providers and 500+ models behind one endpoint with automatic failover and token compression. | Free | 4 | [review](https://ugliai.com/en/ai-tools/omniroute/) |
 | [Sensely](https://sensely.com) 🇨🇳 | Sensely is an enterprise virtual nurse and health-navigation platform for payers, providers, pharmaceutical companies, and employers. | Paid | 4 | [review](https://ugliai.com/en/ai-tools/sensely/) |
 | [Question.AI](https://www.questionai.com/) 🇨🇳 | A current Question.AI review covering version 3.6.0, photo and PDF homework help, subscriptions, model disclosures, academic integrity, parental oversight, and the risks attached to its shared-content license. | Freemium | 3.8 | [review](https://ugliai.com/en/ai-tools/question-ai/) |
 | [Bron](https://askbron.ai/) | Bron is PlayVision's 18+ AI sports-research tool with three free prompts per day and Pro at $29.99 monthly or $249.99 annually; it takes no wagers, predictions can be unreliable, and Anthropic requests pass through Helicone while PostHog can see response content. | Freemium | 3.7 | [review](https://ugliai.com/en/ai-tools/bron/) |
