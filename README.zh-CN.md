@@ -1,6 +1,6 @@
 # Awesome AI Tools｜AI 工具精选
 
-精选 **680 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
+精选 **681 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
 
 与 [丑橘AI · UgliAI Hub](https://ugliai.com/) 同步维护 —— 每个条目都指向完整测评，而不只是官网链接。
 
@@ -16,7 +16,7 @@
 - [编程](#编程) (82)
 - [写作](#写作) (55)
 - [办公](#办公) (89)
-- [音视频](#音视频) (103)
+- [音视频](#音视频) (104)
 - [搜索](#搜索) (44)
 - [智能体](#智能体) (93)
 - [MCP](#mcp) (62)
@@ -480,6 +480,7 @@
 | [海绵音乐](https://www.haimian.com) 🇨🇳 | 海绵音乐是字节跳动旗下的中文 AI 音乐创作平台，当前官网提供 Music 5.3、纯音乐、灵感成歌、歌词创作、改编与资产管理入口。 | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/haimianyinyue/) |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🇨🇳 | Deep-Live-Cam 是开源的单图实时换脸与视频处理工具，适合在本人授权的角色表演、艺术和研究项目中本地运行。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/deep-live-cam/) |
 | [Mojo](https://mojo.video) 🇨🇳 | Mojo 是面向短视频与社交内容的移动编辑器，提供动画模板、字幕、去背、品牌套件与 AI 生成功能。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/mojo/) |
+| [Recapo.ai](https://recapo.ai?from=ugliai-awesome-ai-tools) 🇨🇳 | Recapo.ai 是面向影视解说、口播切片、长视频转短视频和营销内容的云端 AI 视频工作流，结合对话式剪辑、脚本、字幕、AI 配音、竖屏重构与云端导出，适合需要批量复用已有素材的创作者和小团队。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/recapo-ai/) |
 | [Seko](https://seko.sensetime.com) 🇨🇳 | Seko 是商汤体系面向短视频与 AI 短剧的一体化生成平台，覆盖脚本、分镜、角色、配音和成片。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/seko/) |
 | [SkyReels](https://www.skyreels.ai) 🇨🇳 | SkyReels 是面向故事与短剧生产的 AI 视频工作台，重点在剧本、角色、分镜、单镜头生成和后期组装。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/skyreels/) |
 | [腾讯混元视频](https://video.hunyuan.tencent.com) 🇨🇳 | 腾讯混元视频是面向普通创作者的官方视频生成服务入口，可从提示词或参考图制作短片。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/hunyuan-video/) |

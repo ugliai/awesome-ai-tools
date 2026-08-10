@@ -1,6 +1,6 @@
 # Awesome AI Tools
 
-A curated list of **680 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
+A curated list of **681 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
 
 Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links to a full review, not just a homepage link.
 
@@ -16,7 +16,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 - [Coding](#coding) (82)
 - [Writing](#writing) (55)
 - [Productivity](#productivity) (89)
-- [Audio & Video](#audio--video) (103)
+- [Audio & Video](#audio--video) (104)
 - [Search](#search) (44)
 - [AI Agents](#ai-agents) (93)
 - [MCP Servers](#mcp-servers) (62)
@@ -480,6 +480,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [海绵音乐](https://www.haimian.com) 🇨🇳 | Haimian Music is ByteDance's Chinese AI song platform. | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/haimianyinyue/) |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) 🇨🇳 | Deep-Live-Cam is an open-source face-swap tool for consented art and research, with demanding installation, hardware, model-license, and disclosure duties. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/deep-live-cam/) |
 | [Mojo](https://mojo.video) 🇨🇳 | Mojo is a mobile social-content editor with animated templates, captions, background removal, brand tools, and credit-metered AI. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/mojo/) |
+| [Recapo.ai](https://recapo.ai?from=ugliai-awesome-ai-tools) 🇨🇳 | A cloud AI video workflow for film recaps, talking-head clips, long-to-short repurposing, and marketing content, combining chat-based editing, scripts, captions, AI voiceover, reframing, and cloud rendering for creators and small teams. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/recapo-ai/) |
 | [Seko](https://seko.sensetime.com) 🇨🇳 | Seko is a SenseTime-ecosystem AI video platform covering scripts, storyboards, characters, voices, and final clips. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/seko/) |
 | [SkyReels](https://www.skyreels.ai) 🇨🇳 | SkyReels is an AI story-video workspace organized around scripts, characters, storyboards, shot generation, and assembly. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/skyreels/) |
 | [腾讯混元视频](https://video.hunyuan.tencent.com) 🇨🇳 | Tencent Hunyuan Video is a hosted video tool, separate from Tencent Cloud APIs and model repositories. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/hunyuan-video/) |
