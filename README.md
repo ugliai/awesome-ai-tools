@@ -1,6 +1,6 @@
 # Awesome AI Tools
 
-A curated list of **681 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
+A curated list of **684 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
 
 Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links to a full review, not just a homepage link.
 
@@ -12,13 +12,13 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 ## Contents
 
 - [Chat & Assistants](#chat--assistants) (56)
-- [Image Generation](#image-generation) (60)
-- [Coding](#coding) (82)
+- [Image Generation](#image-generation) (61)
+- [Coding](#coding) (83)
 - [Writing](#writing) (55)
 - [Productivity](#productivity) (89)
 - [Audio & Video](#audio--video) (104)
 - [Search](#search) (44)
-- [AI Agents](#ai-agents) (93)
+- [AI Agents](#ai-agents) (94)
 - [MCP Servers](#mcp-servers) (62)
 - [Others](#others) (36)
 
@@ -126,6 +126,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Freepik AI](https://www.freepik.com) |  | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/freepik/) |
 | [Microsoft Designer Image Creator](https://designer.microsoft.com/image-creator) | Microsoft's former Bing Image Creator now runs through Designer and Copilot, with account-based boosts, AI provenance, and Content Credentials. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/bing-image-creator/) |
 | [PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) 🇨🇳 |  | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/promptenhancer/) |
+| [RedInk](https://redink.top) 🇨🇳 | RedInk is a self-hosted Xiaohongshu (RedNote) post generator built on Nano Banana Pro — one sentence produces an outline, a cover, multi-page images, and captions. | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/redink/) |
 | [starryai](https://starryai.com) | starryai review covering its mobile image workflow, free credits, subscriptions, style control, public sharing, commercial rights, privacy, and model changes. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/starryai/) |
 | [WOMBO Dream](https://dream.ai/) | WOMBO Dream review covering mobile presets, free and Premium limits, renewal, generation control, public sharing, commercial rights, privacy, and model changes. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/wombo-dream/) |
 | [AI Mirror](https://www.polyversestudio.com) | AI Mirror is Polyverse's cross-platform AI photo and video styling app, currently at version 7.0.8. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/ai-mirror/) |
@@ -202,6 +203,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Baidu Comate](https://comate.baidu.com) 🇨🇳 | Baidu Comate is a China-focused AI development product offering the Comate AI IDE and plugins for established IDEs. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/comate/) |
 | [claude-mem](https://cmem.ai/) 🇨🇳 | claude-mem 13.11 is an Apache-2.0 persistent-memory plugin for Claude Code. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/claude-mem/) |
 | [ECC](https://github.com/affaan-m/ECC) 🇨🇳 | ECC is a cross-harness coding-agent workflow suite, reviewed across v2 OSS, hosted Pro, invasive installs, hooks, skills, permissions, and commit pinning. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/ecc/) |
+| [jcode](https://jcode.sh) 🇨🇳 | jcode is an MIT-licensed terminal coding agent written in Rust, built for low RAM use, same-repo Swarm collaboration, and semantic memory. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/jcode/) |
 | [JeecgBoot](https://jeecg.com) 🇨🇳 | JeecgBoot is a Chinese enterprise AI low-code platform (Apache-2.0, 47.3k+ GitHub stars) combining online forms, code generation, reports and dashboards with a built-in AI application platform and RAG knowledge base. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/jeecgboot/) |
 | [Junie](https://www.jetbrains.com/junie) | Junie is JetBrains' coding agent for supported JetBrains IDEs. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/junie/) |
 | [Lovable](https://lovable.dev) |  | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/lovable/) |
@@ -559,6 +561,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [FastGPT](https://fastgpt.io) 🇨🇳⭐ |  | Freemium | 4.5 | [review](https://ugliai.com/en/ai-tools/fastgpt/) |
 | [LangGraph](https://www.langchain.com/langgraph) 🇨🇳⭐ | LangGraph review: a developer framework for stateful AI agents, multi-step workflows, tool use, RAG orchestration, and production AI applications. | Freemium | 4.5 | [review](https://ugliai.com/en/ai-tools/langgraph/) |
 | [LlamaIndex](https://www.llamaindex.ai/llamaindex) ⭐ | LlamaIndex is an MIT-licensed framework for private data, RAG, and document agents, with connectors, indexes, retrieval, query engines, and event-driven workflows. | Freemium | 4.5 | [review](https://ugliai.com/en/ai-tools/llama-index/) |
+| [QwenPaw](https://qwenpaw.agentscope.io/) 🇨🇳⭐ | QwenPaw is the AgentScope team's open-source personal AI assistant (Apache-2.0) — deploy locally or in the cloud, with three-layer memory, a kernel-level sandbox, plugins, and IM channel support. | Free | 4.5 | [review](https://ugliai.com/en/ai-tools/qwenpaw/) |
 | [Agno](https://www.agno.com) 🇨🇳⭐ | Agno, formerly Phidata, combines a Python agent framework with the AgentOS runtime and control plane. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/agno/) |
 | [AstrBot](https://astrbot.app) 🇨🇳⭐ | AstrBot review: a Chinese open-source agent and chatbot framework for QQ, WeCom, Feishu, Telegram, Discord, and other chat platforms. | Free | 4.4 | [review](https://ugliai.com/en/ai-tools/astrbot/) |
 | [cua](https://cua.ai) ⭐ | cua is open infrastructure for computer-use agents, combining background desktop drivers, cross-OS sandbox SDKs, benchmarks, trajectories, and hosted fleets. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/cua/) |

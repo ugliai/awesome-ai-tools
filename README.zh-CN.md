@@ -1,6 +1,6 @@
 # Awesome AI Tools｜AI 工具精选
 
-精选 **681 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
+精选 **684 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
 
 与 [丑橘AI · UgliAI Hub](https://ugliai.com/) 同步维护 —— 每个条目都指向完整测评，而不只是官网链接。
 
@@ -12,13 +12,13 @@
 ## 目录
 
 - [对话](#对话) (56)
-- [绘图](#绘图) (60)
-- [编程](#编程) (82)
+- [绘图](#绘图) (61)
+- [编程](#编程) (83)
 - [写作](#写作) (55)
 - [办公](#办公) (89)
 - [音视频](#音视频) (104)
 - [搜索](#搜索) (44)
-- [智能体](#智能体) (93)
+- [智能体](#智能体) (94)
 - [MCP](#mcp) (62)
 - [其他](#其他) (36)
 
@@ -125,6 +125,7 @@
 | [Freepik AI](https://www.freepik.com) |  | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/freepik/) |
 | [Microsoft Designer Image Creator](https://designer.microsoft.com/image-creator) | 微软原 Bing Image Creator 截至 2026 年 7 月主要作为 Microsoft Designer Image Creator 和 Copilot 图像生成功能运行，使用微软账号、boosts 与 Content Credentials；旧入口、免费额度和模型会变化，商用仍需核对肖像、版权与品牌权利。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/bing-image-creator/) |
 | [PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) 🇨🇳 |  | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/promptenhancer/) |
+| [RedInk](https://redink.top) 🇨🇳 | RedInk 是自部署的小红书图文生成器，基于 Nano Banana Pro 出封面和内容页，一句话生成大纲、封面、多页图文和文案。 | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/redink/) |
 | [starryai](https://starryai.com) | starryai 深度评测：分析其 iOS、Android 与网页端的移动优先生图体验、免费 credits 和商店订阅边界，覆盖模型与风格控制、作品公开设置、商用权利、参考图许可、真人肖像同意、云端隐私、自动续费、额度真实成本和版本波动。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/starryai/) |
 | [WOMBO Dream](https://dream.ai/) | WOMBO Dream 深度评测：分析其移动优先的提示词与风格预设工作流、免费体验和 Premium 商店订阅边界，覆盖生成控制、导出限制、自动续费、公开分享、商业使用、参考图授权、真人肖像同意、云端上传隐私、账户内容删除流程及模型版本变化。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/wombo-dream/) |
 | [堆友](https://d.design) 🇨🇳 | 堆友是 Alibaba Design 打造的 AI 设计生产力平台，覆盖 AI 绘画、商品场景图、模特图、抠图、高清放大、3D 与设计素材。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/duiyou/) |
@@ -201,6 +202,7 @@
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazon Q Developer 是 AWS 面向软件开发全生命周期的 AI 助手，覆盖 IDE、CLI、AWS 控制台、代码安全扫描与 Java/.NET 现代化。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/amazon-q/) |
 | [claude-mem](https://cmem.ai/) 🇨🇳 | claude-mem 13.11 是 Apache-2.0 的 Claude Code 持久记忆插件。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/claude-mem/) |
 | [ECC](https://github.com/affaan-m/ECC) 🇨🇳 | ECC（Everything Claude Code）是跨 Claude Code、Codex、Cursor、OpenCode 等编程智能体环境的工作流套件，本文重点评估 v2 开源版与托管 ECC Pro、安装侵入性、Hooks、Skills、权限及版本锁定风险。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/ecc/) |
+| [jcode](https://jcode.sh) 🇨🇳 | jcode 是 Rust 写的开源终端编码 Agent（MIT），主打低内存、多会话 Swarm 协作与语义记忆，可接 Claude、Codex、DeepSeek、阿里云等 provider。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/jcode/) |
 | [JeecgBoot](https://jeecg.com) 🇨🇳 | JeecgBoot 是国产企业级 AI 低代码平台（Apache-2.0，GitHub 4.7 万+ star），在线表单、代码生成、报表大屏加内置 AI 应用平台与 RAG 知识库。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/jeecgboot/) |
 | [Junie](https://www.jetbrains.com/junie) | Junie 是 JetBrains 的 AI 编程 Agent，可在受支持的 JetBrains IDE 中理解项目、制定计划、编辑多文件并运行测试。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/junie/) |
 | [Lovable](https://lovable.dev) |  | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/lovable/) |
@@ -559,6 +561,7 @@
 | [FastGPT](https://fastgpt.io) 🇨🇳⭐ |  | 免费增值 | 4.5 | [测评](https://ugliai.com/ai-tools/fastgpt/) |
 | [LangGraph](https://www.langchain.com/langgraph) 🇨🇳⭐ | LangGraph 深度测评：适合谁、核心功能、价格、使用体验和替代品对比。 | 免费增值 | 4.5 | [测评](https://ugliai.com/ai-tools/langgraph/) |
 | [LlamaIndex](https://www.llamaindex.ai/llamaindex) ⭐ | LlamaIndex 是面向私有数据、RAG 和文档 Agent 的 MIT 开源框架，提供连接器、索引、检索、查询引擎与事件驱动 Workflows。 | 免费增值 | 4.5 | [测评](https://ugliai.com/ai-tools/llama-index/) |
+| [QwenPaw](https://qwenpaw.agentscope.io/) 🇨🇳⭐ | QwenPaw 是 AgentScope 团队开源的个人 AI 助手（Apache-2.0），可本地或云端部署，三层记忆、内核级沙箱、插件市场，并接入钉钉飞书微信等渠道。 | 免费 | 4.5 | [测评](https://ugliai.com/ai-tools/qwenpaw/) |
 | [Agno](https://www.agno.com) 🇨🇳⭐ | Agno（原 Phidata）是面向 Python 团队的 Agent 平台框架与 AgentOS 运行时，覆盖单 Agent、Team、Workflow、生产 API、存储、权限和 OpenTelemetry 可观测性。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/agno/) |
 | [AstrBot](https://astrbot.app) 🇨🇳⭐ | AstrBot 深度测评：面向 QQ、企业微信、飞书、Telegram、Discord 等聊天平台的中文开源 Agent 与机器人框架。 | 免费 | 4.4 | [测评](https://ugliai.com/ai-tools/astrbot/) |
 | [cua](https://cua.ai) ⭐ | cua 是面向 computer-use 智能体的开源基础设施，提供跨 Linux、Windows、macOS、Android 的后台驱动、虚拟环境 SDK、基准与云端机群。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/cua/) |
