@@ -1,6 +1,6 @@
 # Awesome AI Tools｜AI 工具精选
 
-精选 **684 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
+精选 **685 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
 
 与 [丑橘AI · UgliAI Hub](https://ugliai.com/) 同步维护 —— 每个条目都指向完整测评，而不只是官网链接。
 
@@ -18,7 +18,7 @@
 - [办公](#办公) (89)
 - [音视频](#音视频) (104)
 - [搜索](#搜索) (44)
-- [智能体](#智能体) (94)
+- [智能体](#智能体) (95)
 - [MCP](#mcp) (62)
 - [其他](#其他) (36)
 
@@ -592,6 +592,7 @@
 | [RAGFlow](https://ragflow.io) 🇨🇳 | RAGFlow 企业文档 RAG 决策指南：分析复杂文档解析、分块与检索、引用、知识库权限、自托管资源、索引与模型成本、云服务及成熟度，并对比 Dify、GraphRAG 等替代方案，帮助知识工程团队判断它是否适合合同、研报、手册和扫描资料问答。 | 免费增值 | 4.4 | [测评](https://ugliai.com/ai-tools/ragflow/) |
 | [Activepieces](https://www.activepieces.com) 🇨🇳 | Activepieces 开源 AI 自动化决策指南：分析 MIT 社区版、Cloud 活跃流程计费、连接器、Agent 与 MCP、人机审批、自托管架构和权限治理，并对比 n8n、Zapier 等替代品，帮助中小团队判断它是否适合内部流程、SaaS 集成与可控的 AI 自动化。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/activepieces/) |
 | [Browser Harness](https://browser-harness.com) 🇨🇳 | Browser Harness 是 browser-use 团队推出的轻量浏览器智能体控制层，通过可编辑 CDP 辅助代码连接真实或云端浏览器。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/browser-harness/) |
+| [DeepSeek Harness](https://deepseek.com/harness) 🇨🇳 | DeepSeek Harness（dsh）深度测评：万物皆插件的开源 agent harness，适合谁、核心架构、安装与用法、developer preview 的风险，以及与 Claude Code、Codex、OpenClaw 的差别。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/deepseek-harness/) |
 | [LightRAG](https://github.com/HKUDS/LightRAG) 🇨🇳 | LightRAG 深度测评：港大开源的轻量级图增强 RAG 框架，用知识图谱 + 向量双层检索提升多跳问答质量，比 GraphRAG 更省 token。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/lightrag/) |
 | [Manus](https://manus.im) | Manus 是可在云端计算机中自主规划、浏览网页、处理文件、运行代码并交付成果的通用 AI Agent，适合研究、数据分析、内容制作与应用原型；复杂任务仍需分阶段验收，并对来源、计算和不可逆操作进行人工复核。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/manus/) |
 | [MiniMax Hub](https://hub.minimaxi.com) 🇨🇳 | MiniMax Hub 是面向 macOS 与 Windows 的多模态 AI 创作工作站，把脚本、图像、视频、配音、音乐和本地素材放进统一画布，由 Agent、云端模型与可复用 Skills 协作完成内容生产。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/minimax-hub/) |

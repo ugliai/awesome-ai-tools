@@ -1,6 +1,6 @@
 # Awesome AI Tools
 
-A curated list of **684 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
+A curated list of **685 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
 
 Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links to a full review, not just a homepage link.
 
@@ -18,7 +18,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 - [Productivity](#productivity) (89)
 - [Audio & Video](#audio--video) (104)
 - [Search](#search) (44)
-- [AI Agents](#ai-agents) (94)
+- [AI Agents](#ai-agents) (95)
 - [MCP Servers](#mcp-servers) (62)
 - [Others](#others) (36)
 
@@ -592,6 +592,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [RAGFlow](https://ragflow.io) 🇨🇳 | Decision guide to RAGFlow for complex document parsing, chunking, retrieval, citations, permissions, self-hosting, indexing and model costs, licensing, and alternatives. | Freemium | 4.4 | [review](https://ugliai.com/en/ai-tools/ragflow/) |
 | [Activepieces](https://www.activepieces.com) 🇨🇳 | Decision guide to Activepieces, covering its MIT Community Edition, active-flow Cloud pricing, integrations, agents and MCP, human approval, self-hosting, governance, and alternatives. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/activepieces/) |
 | [Browser Harness](https://browser-harness.com) 🇨🇳 | Browser Harness is an editable CDP layer for coding agents, with reusable browser skills, task recordings, local Chrome access, and optional cloud browsers. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/browser-harness/) |
+| [DeepSeek Harness](https://deepseek.com/harness) 🇨🇳 | DeepSeek Harness (dsh) review: the MIT-licensed everything-is-a-plugin agent harness from DeepSeek. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/deepseek-harness/) |
 | [LightRAG](https://github.com/HKUDS/LightRAG) 🇨🇳 | LightRAG review: HKU's lightweight graph-enhanced RAG framework using knowledge graph plus vector dual-level retrieval for multi-hop questions at a fraction of GraphRAG's cost. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/lightrag/) |
 | [Manus](https://manus.im) | Manus is a general AI agent that plans work, browses the web, runs code, handles files and delivers artifacts from a cloud computer, with human review still essential for long or consequential tasks. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/manus/) |
 | [MiniMax Hub](https://hub.minimaxi.com) 🇨🇳 | MiniMax Hub is a macOS and Windows multimodal creative workstation that combines a canvas, agents, cloud models, reusable Skills, and local media assets for end-to-end content production. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/minimax-hub/) |
