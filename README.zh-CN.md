@@ -1,6 +1,6 @@
 # Awesome AI Tools｜AI 工具精选
 
-精选 **685 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
+精选 **687 个 AI 工具**，每一个都有独立测评页，覆盖功能、定价、适合人群与替代品对比。
 
 与 [丑橘AI · UgliAI Hub](https://ugliai.com/) 同步维护 —— 每个条目都指向完整测评，而不只是官网链接。
 
@@ -18,7 +18,7 @@
 - [办公](#办公) (89)
 - [音视频](#音视频) (104)
 - [搜索](#搜索) (44)
-- [智能体](#智能体) (95)
+- [智能体](#智能体) (97)
 - [MCP](#mcp) (62)
 - [其他](#其他) (36)
 
@@ -601,6 +601,7 @@
 | [QoderWork](https://qoder.com/qoderwork) 🇨🇳 | QoderWork 是独立于 Qoder 编程产品的 macOS 与 Windows 桌面通用工作智能体，可操作授权文件夹、浏览网页、分析表格并生成 Word、Excel、PPT、PDF 和视觉内容。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/qoderwork/) |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe 持续记录屏幕与音频并全部存在本地，让 AI 助手能检索你看过、说过、听过的一切。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/screenpipe/) |
 | [TradingAgents](https://github.com/tauricresearch/tradingagents) 🇨🇳 | TradingAgents 是基于 LangGraph 的开源多智能体金融研究框架，由分析师、多空研究员、交易员和风险角色协作生成模拟决策。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/tradingagents/) |
+| [WorkBuddy](https://workbuddy.cn/) 🇨🇳 | WorkBuddy 是腾讯推出的办公 AI Agent，可处理文件、调用连接器并执行多步骤任务。 | 免费增值 | 4.3 | [测评](https://ugliai.com/ai-tools/workbuddy/) |
 | [ZeroClaw](https://www.zeroclawlabs.ai/) 🇨🇳 | ZeroClaw 是 Rust 编写的开源个人 AI 助手运行时（GitHub 3.2 万+ star），单二进制部署，30+ 消息渠道、20+ 模型供应商，数据完全自持。 | 免费 | 4.3 | [测评](https://ugliai.com/ai-tools/zeroclaw/) |
 | [Coze](https://www.coze.com) 🇨🇳 | Coze 深度测评：适合谁、核心功能、价格、使用体验和替代品对比。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/coze/) |
 | [Flowith](https://flowith.io) 🇨🇳 | Flowith 是以无限画布、知识库和 Oracle Agent 为核心的 AI 创作与研究工作台，适合把复杂问题拆成可视节点并并行推进；套餐额度、模型可用性与任务执行可靠性仍需按账号和真实工作负载实测。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/flowith/) |
@@ -612,11 +613,11 @@
 | [Tabbit](https://www.tabbit.com) 🇨🇳 | Tabbit 是北京酷讯互动科技有限公司及关联方运营的专有 AI 浏览器，整合网页上下文、对话、收藏、妙招和 Agent 操作。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/tabbit/) |
 | [The Context Company](https://www.thecontextcompany.com) | The Context Company 是面向生产环境 AI Agent 的可观测性平台，覆盖 trace、工具调用、静默失败、用户反馈和成本分析。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/the-context-company/) |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) 🇨🇳 | UI-TARS Desktop 是字节跳动开源的桌面 GUI Agent，通过截图、视觉语言模型和鼠标键盘动作操作 Windows、macOS 或浏览器。 | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/ui-tars-desktop/) |
-| [WorkBuddy](https://workbuddy.cn/) 🇨🇳 | WorkBuddy 是腾讯推出的办公 AI Agent，可处理文件、调用连接器并执行多步骤任务。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/workbuddy/) |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) 🇨🇳 | xiaozhi-esp32-server 是小智 ESP32 语音硬件的开源自建服务端，MIT 协议，ASR/LLM/TTS 全可插拔，支持声纹、记忆、RAG 与 MCP。 | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/xiaozhi-esp32-server/) |
 | [万智](https://www.wanzhi.com) 🇨🇳 | 万智是零一万物（01.AI）面向企业的 Agent 平台，覆盖智能体构建、知识库、工具与 MCP、工作流、API 和私有化部署。 | 付费 | 4.2 | [测评](https://ugliai.com/ai-tools/wanzhi/) |
 | [纳米AI](https://www.n.cn) 🇨🇳 | 纳米AI 是 360 的国内 AI 智能体平台，提供多模型对话、MCP、知识库、行动执行与内容生成。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/nami-ai/) |
 | [讯飞星辰 Agent（Astron Agent）](https://agent.xfyun.cn/agentbuilder/home) 🇨🇳 | 讯飞星辰 Agent（Astron Agent）是科大讯飞的一站式智能体开发平台，提供托管搭建、工作流、RAG、插件、MCP、评测和多渠道发布，并有 Apache 2.0 自部署框架。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/xunfei-xingchen/) |
+| [豆包工作](https://www.doubao.com/work) 🇨🇳 | 豆包工作是字节跳动 2026 年 8 月推出的办公 Agent 桌面客户端，标语「工作新习惯，先让豆包干」。 | 免费增值 | 4.2 | [测评](https://ugliai.com/ai-tools/doubao-work/) |
 | [阶跃AI](https://www.stepfun.com/chats/new) 🇨🇳 | 阶跃AI 是阶跃星辰当前运营的多功能 AI 助手，原“跃问”品牌已并入新入口。 | 免费 | 4.2 | [测评](https://ugliai.com/ai-tools/yuewen/) |
 | [CowAgent](https://cowagent.ai/) 🇨🇳 | CowAgent 2.1.4 是 MIT 开源的自托管多渠道 Agent，也可连接 LinkAI 托管服务。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/cowagent/) |
 | [DuMate](https://www.dumate.cn) 🇨🇳 | DuMate 是百度智能云的桌面办公智能体，提供文件、Office/WPS、浏览器和业务系统自动化。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/dumate/) |
@@ -625,6 +626,7 @@
 | [Leon](https://getleon.ai) 🇨🇳 | Leon 是 MIT 开源的自托管个人 AI 助手。 | 免费 | 4.1 | [测评](https://ugliai.com/ai-tools/leon/) |
 | [watsonx Assistant](https://www.ibm.com/products/watsonx-orchestrate) 🇨🇳 | watsonx Assistant（原 Watson Assistant）曾是 IBM 的企业对话式 AI 与客服自动化平台，用于知识问答、客户自助和多渠道服务。 | 付费 | 4.1 | [测评](https://ugliai.com/ai-tools/watson-assistant/) |
 | [WeKnora](https://weknora.weixin.qq.com) 🇨🇳 | WeKnora 深度测评：微信团队开源的文档理解与检索问答框架（RAG），支持私有化部署、多格式文档解析与知识图谱增强，是 ima 知识库同源技术。 | 免费 | 4.1 | [测评](https://ugliai.com/ai-tools/weknora/) |
+| [千问办公](https://qwenwork.cn/) 🇨🇳 | 千问办公（QwenWork）是阿里推出的一站式 AI 办公 Agent，2026 年 8 月公测，主打「一句话拿到成品」：直接交付 PPT、文档、表格与可发布网页，支持钉钉内唤起、桌面端读写本地文件、云端定时任务与浏览器自动化。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/qwenwork/) |
 | [响指 HaiSnap](https://www.haisnap.com) 🇨🇳 | 响指 HaiSnap 是仍在运营的专有云端 AI Agent 与应用生成平台。 | 免费增值 | 4.1 | [测评](https://ugliai.com/ai-tools/haisnap/) |
 | [ElizaOS](https://elizaos.ai) 🇨🇳 | ElizaOS 深度测评：TypeScript 生态最流行的开源 AI Agent 操作系统，以人格化角色、多平台连接器（Discord/X/Telegram）和插件市场见长，Web3 社区应用广泛。 | 免费 | 4 | [测评](https://ugliai.com/ai-tools/elizaos/) |
 | [Hermes One（Hermes Desktop）](https://hermesone.org) 🇨🇳 |  | 免费 | 4 | [测评](https://ugliai.com/ai-tools/hermes-desktop/) |

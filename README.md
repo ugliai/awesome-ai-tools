@@ -1,6 +1,6 @@
 # Awesome AI Tools
 
-A curated list of **685 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
+A curated list of **687 AI tools**, each with a hands-on review page covering features, pricing, target users and alternatives.
 
 Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links to a full review, not just a homepage link.
 
@@ -18,7 +18,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 - [Productivity](#productivity) (89)
 - [Audio & Video](#audio--video) (104)
 - [Search](#search) (44)
-- [AI Agents](#ai-agents) (95)
+- [AI Agents](#ai-agents) (97)
 - [MCP Servers](#mcp-servers) (62)
 - [Others](#others) (36)
 
@@ -601,8 +601,10 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [QoderWork](https://qoder.com/qoderwork) 🇨🇳 | QoderWork is a Mac and Windows desktop agent for files, web research, data analysis, and documents. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/qoderwork/) |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe continuously captures your screen and audio, stores it locally, and exposes it to AI assistants over MCP. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/screenpipe/) |
 | [TradingAgents](https://github.com/tauricresearch/tradingagents) 🇨🇳 | TradingAgents is an open-source LangGraph framework for multi-agent market research, covering v0.3.1, API costs, data risks, reproducibility, and backtest gaps. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/tradingagents/) |
+| [WorkBuddy](https://workbuddy.cn/) 🇨🇳 | WorkBuddy is Tencent's office AI agent for files, connectors, and multi-step tasks. | Freemium | 4.3 | [review](https://ugliai.com/en/ai-tools/workbuddy/) |
 | [ZeroClaw](https://www.zeroclawlabs.ai/) 🇨🇳 | A current ZeroClaw review covering its Rust single-binary personal AI assistant runtime, 30+ message channels, 20+ providers with failover, self-hosted deployment options, and how it compares to OpenClaw. | Free | 4.3 | [review](https://ugliai.com/en/ai-tools/zeroclaw/) |
 | [Coze](https://www.coze.com) 🇨🇳 | Coze review: a low-code platform for building bots, AI agents, customer support assistants, content helpers, and automated conversation workflows. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/coze/) |
+| [Doubao Work](https://www.doubao.com/work) 🇨🇳 | Doubao Work is ByteDance's office agent desktop client, launched 25 August 2026. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/doubao-work/) |
 | [Flowith](https://flowith.io) 🇨🇳 | Flowith is a canvas-based AI workspace combining knowledge, branching conversations and the Oracle agent for complex research and creation, with changing credits and task reliability best tested in-account. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/flowith/) |
 | [GenericAgent](https://gaagent.ai) 🇨🇳 | GenericAgent is a minimal self-evolving local agent controlling files, code, a real browser, input, and ADB. | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/genericagent/) |
 | [Genspark](https://www.genspark.ai) | Genspark has expanded from Sparkpage-style AI search into a Super Agent and AI Workspace for research, documents, slides, sheets, websites, and other artifacts. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/genspark/) |
@@ -614,7 +616,6 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Tabbit](https://www.tabbit.com) 🇨🇳 | Tabbit is a proprietary AI browser operated in China by Beijing Kuxun Interactive Technology and affiliates. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/tabbit/) |
 | [The Context Company](https://www.thecontextcompany.com) | The Context Company is a production AI-agent observability platform for traces, tool calls, silent failures, feedback, and cost analysis. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/the-context-company/) |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) 🇨🇳 | UI-TARS Desktop is ByteDance's open-source desktop GUI agent, using screenshots, vision-language models, and mouse and keyboard actions on Windows, macOS, and browsers. | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/ui-tars-desktop/) |
-| [WorkBuddy](https://workbuddy.cn/) 🇨🇳 | WorkBuddy is Tencent's office AI agent for files, connectors, and multi-step tasks. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/workbuddy/) |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) 🇨🇳 | xiaozhi-esp32-server is an MIT-licensed self-hosted backend for XiaoZhi ESP32 voice hardware, with pluggable ASR, LLM, and TTS plus voiceprint, memory, RAG, and MCP. | Free | 4.2 | [review](https://ugliai.com/en/ai-tools/xiaozhi-esp32-server/) |
 | [万智](https://www.wanzhi.com) 🇨🇳 | Wanzhi is 01.AI's enterprise Agent platform for agent building, knowledge, tools, MCP, workflows, APIs, and private deployment, sold through unpriced Standard, Pro, and Max plans. | Paid | 4.2 | [review](https://ugliai.com/en/ai-tools/wanzhi/) |
 | [纳米AI](https://www.n.cn) 🇨🇳 | Nami AI is 360's mainland China agent platform for multiple models, MCP, knowledge bases, actions, and content generation. | Freemium | 4.2 | [review](https://ugliai.com/en/ai-tools/nami-ai/) |
@@ -623,6 +624,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [fast-agent](https://fast-agent.ai) 🇨🇳 | fast-agent review: the MCP-native Python agent framework where decorators define agents and workflows in minutes, with complete MCP feature support and built-in interactive debugging. | Free | 4.1 | [review](https://ugliai.com/en/ai-tools/fast-agent/) |
 | [Hyperspell](https://hyperspell.com) | Hyperspell is a hosted company-memory and context platform for AI agents, with business-source connectors, permission-aware retrieval, APIs, MCP, and MIT-licensed Python and TypeScript SDKs. | Paid | 4.1 | [review](https://ugliai.com/en/ai-tools/hyperspell/) |
 | [Leon](https://getleon.ai) 🇨🇳 | Leon is an MIT-licensed, self-hosted personal AI assistant. | Free | 4.1 | [review](https://ugliai.com/en/ai-tools/leon/) |
+| [QwenWork](https://qwenwork.cn/) 🇨🇳 | QwenWork is Alibaba's AI office agent, launched in public beta in August 2026. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/qwenwork/) |
 | [watsonx Assistant](https://www.ibm.com/products/watsonx-orchestrate) 🇨🇳 | watsonx Assistant, formerly Watson Assistant, was IBM's enterprise conversational AI and customer-service automation platform. | Paid | 4.1 | [review](https://ugliai.com/en/ai-tools/watson-assistant/) |
 | [WeKnora](https://weknora.weixin.qq.com) 🇨🇳 | WeKnora review: the WeChat team's open-source document understanding and retrieval Q&A framework (RAG) with private deployment, multi-format parsing, and knowledge-graph-enhanced retrieval. | Free | 4.1 | [review](https://ugliai.com/en/ai-tools/weknora/) |
 | [响指 HaiSnap](https://www.haisnap.com) 🇨🇳 | HaiSnap is an active proprietary cloud agent and app-generation platform. | Freemium | 4.1 | [review](https://ugliai.com/en/ai-tools/haisnap/) |
