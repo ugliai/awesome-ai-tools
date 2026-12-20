@@ -82,6 +82,7 @@ Maintained alongside [UgliAI Hub](https://ugliai.com/en/) — every entry links 
 | [Swerve](https://www.getswerve.com/) 🇨🇳 | Swerve is MSPW's actively maintained adult AI character-chat app, currently at version 1.26. | Freemium | 3.4 | [review](https://ugliai.com/en/ai-tools/swerve/) |
 | [LanguagePro](https://languagepro.app/) | LanguagePro remains listed on the App Store, but its iOS/iPadOS/Mac binary is stale. | Freemium | 3.2 | [review](https://ugliai.com/en/ai-tools/languagepro/) |
 | [JianZhi AI](https://ai.jianzhiai.net/) 🇨🇳 | JianZhi AI is an adult-only, broad multi-model assistant, not the short-video copywriting tool described by the former Chuangyi AI entry. | Freemium | 3 | [review](https://ugliai.com/en/ai-tools/jianzhiai/) |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | Freemium | - | - |
 
 ## Image Generation
 
